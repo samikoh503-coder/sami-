@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PinSpace - Discover Ideas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">PinSpace</div>
+
+  <nav>
+    <a href="#" class="active">Home</a>
+    <a href="#explore">Explore</a>
+    <a href="#saved">Saved</a>
+  </nav>
+
+  <input type="text" id="search"
+    placeholder="Search ideas...">
+
+  <label class="upload-btn">
+    + Upload
+    <input type="file" id="upload" accept="image/*" hidden>
+  </label>
+
+  <div class="profile">U</div>
+</header>
+
+<section class="hero">
+  <h1>Discover your next big idea.</h1>
+  <p>Find inspiration for everything you love.</p>
+</section>
+
+<section class="categories" id="explore">
+  <button class="cat active" data-category="All">All</button>
+  <button class="cat" data-category="Nature">Nature</button>
+  <button class="cat" data-category="Fashion">Fashion</button>
+  <button class="cat" data-category="Food">Food</button>
+  <button class="cat" data-category="Architecture">Architecture</button>
+</section>
+
+<main class="gallery" id="gallery"></main>
+
+<div class="modal" id="modal">
+  <span class="close">&times;</span>
+  <img id="modalImg" src="" alt="Preview">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
